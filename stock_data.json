@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026/11/30 13:30:45",
+  "updated_at": "2026/12/01 21:12:30",
   "items": [
     {
       "code": "e0780",
       "name": "キャットザイム クランチ(プレミアム チキン)",
       "show_code": "",
-      "current": 834,
-      "good_stock": 834,
-      "reserved": 2,
+      "current": 832,
+      "good_stock": 832,
+      "reserved": 15,
       "ordered": 39,
-      "real_stock": 793,
+      "real_stock": 778,
       "return_stock": 0,
-      "sample_stock": 1984
+      "sample_stock": 1979
     },
     {
       "code": "e0781",
       "name": "キャットザイム クランチ(プレミアム ツナ)",
       "show_code": "",
-      "current": 816,
-      "good_stock": 816,
-      "reserved": 2,
+      "current": 814,
+      "good_stock": 814,
+      "reserved": 16,
       "ordered": 39,
-      "real_stock": 775,
+      "real_stock": 759,
       "return_stock": 0,
-      "sample_stock": 1486
+      "sample_stock": 1481
     },
     {
       "code": "e0782",
       "name": "キャットザイム クランチ (プレミアム ベニソン)",
       "show_code": "",
-      "current": 1441,
-      "good_stock": 1441,
-      "reserved": 2,
+      "current": 1439,
+      "good_stock": 1439,
+      "reserved": 324,
       "ordered": 36,
-      "real_stock": 1403,
+      "real_stock": 1079,
       "return_stock": 0,
-      "sample_stock": 1432
+      "sample_stock": 1427
     },
     {
       "code": "e0783",
       "name": "ドッグザイム ジャーキー (プレミアム コッドフィッシュ)",
       "show_code": "",
-      "current": 1449,
-      "good_stock": 1449,
-      "reserved": 1,
+      "current": 1448,
+      "good_stock": 1448,
+      "reserved": 11,
       "ordered": 108,
-      "real_stock": 1340,
+      "real_stock": 1329,
       "return_stock": 0,
-      "sample_stock": 2365
+      "sample_stock": 2360
     },
     {
       "code": "e0784",
       "name": "ドッグザイム ジャーキー (プレミアム ツナ)",
       "show_code": "",
-      "current": 1485,
-      "good_stock": 1485,
-      "reserved": 1,
+      "current": 1484,
+      "good_stock": 1484,
+      "reserved": 10,
       "ordered": 108,
-      "real_stock": 1376,
+      "real_stock": 1366,
       "return_stock": 0,
-      "sample_stock": 845
+      "sample_stock": 840
     },
     {
       "code": "e0785",
       "name": "ドッグザイム ジャーキー (プレミアム ベニソン)",
       "show_code": "",
-      "current": 1904,
-      "good_stock": 1904,
-      "reserved": 1,
+      "current": 1903,
+      "good_stock": 1903,
+      "reserved": 21,
       "ordered": 109,
-      "real_stock": 1794,
+      "real_stock": 1773,
       "return_stock": 0,
-      "sample_stock": 1885
+      "sample_stock": 1880
     },
     {
       "code": "e0787",
       "name": "【Cat&Dog】オメガ3クリルオイル(15g)",
       "show_code": "",
-      "current": 2598,
-      "good_stock": 2598,
-      "reserved": 2,
+      "current": 2596,
+      "good_stock": 2596,
+      "reserved": 3,
       "ordered": 101,
-      "real_stock": 2495,
+      "real_stock": 2492,
       "return_stock": 0,
       "sample_stock": null
     }
