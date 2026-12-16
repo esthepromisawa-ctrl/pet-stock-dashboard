@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 02:02:28",
+  "updated_at": "2026/12/16 19:17:49",
   "items": [
     {
       "code": "e0780",
@@ -43,11 +43,11 @@
       "show_code": "",
       "current": 1484,
       "good_stock": 1484,
-      "reserved": 0,
+      "reserved": 1,
       "ordered": 108,
-      "real_stock": 1376,
+      "real_stock": 1375,
       "return_stock": 0,
-      "sample_stock": 2145
+      "sample_stock": 1985
     },
     {
       "code": "e0784",
@@ -55,11 +55,11 @@
       "show_code": "",
       "current": 1486,
       "good_stock": 1486,
-      "reserved": 2,
+      "reserved": 3,
       "ordered": 108,
-      "real_stock": 1376,
+      "real_stock": 1375,
       "return_stock": 0,
-      "sample_stock": 620
+      "sample_stock": 460
     },
     {
       "code": "e0785",
@@ -67,11 +67,11 @@
       "show_code": "",
       "current": 1909,
       "good_stock": 1909,
-      "reserved": 1,
+      "reserved": 2,
       "ordered": 109,
-      "real_stock": 1799,
+      "real_stock": 1798,
       "return_stock": 0,
-      "sample_stock": 1660
+      "sample_stock": 1500
     },
     {
       "code": "e0787",
